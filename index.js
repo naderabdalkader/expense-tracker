@@ -1,4 +1,6 @@
 const fs = require("fs");
+const path = require("path");
+const expensesFile = path.join(__dirname, "expenses.json");
 /**  to read the parametar from the terminal it has 3 indexes in the array
  * command = add,delete,patch,list ,
  * description = for the name of expense ,
@@ -9,12 +11,12 @@ const ReadCommand = readCommand();
  * now we have to read data from the database file is json file in our case the read data functions return data in array and 
  * sign it to the data const */
 function readData() {
-  if (!fs.existsSync("./expenses.json")) {
+  if (!fs.existsSync(expensesFile)) {
     console.log("[]");
 
     return [];
   }
-  let data = fs.readFileSync("./expenses.json","utf8");
+  let data = fs.readFileSync(expensesFile,"utf8");
 
   if( data === "" ){
     return data = [];
@@ -138,7 +140,7 @@ function summry(ReadCommand,data) {
 function writeData(data) {
   const data_to_file = JSON.stringify(data, null, 2);
 
-  fs.writeFileSync("./expenses.json", data_to_file);
+  fs.writeFileSync(expensesFile, data_to_file);
 }
 /**the switch  condition is to get any exact command the user want to use and redirect it to the right function*/
 switch (ReadCommand[0]) {

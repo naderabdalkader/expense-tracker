@@ -1,0 +1,1 @@
+{"description":"Expense Tracker CLI and web UI built with raw Node.js, no external libraries. Expenses are saved in a local expenses.json file.","keywords":[],"main":"index.js","name":"expense-tracker","scripts":{"start":"node server.js"},"type":"commonjs","version":"1.0.0"}
