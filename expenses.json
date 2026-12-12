@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "description": "Coffee",
+    "amount": 45,
+    "date": "2026-12-09",
+    "time": "00:51:55"
+  },
+  {
+    "id": 2,
+    "description": "Breakfast",
+    "amount": 120,
+    "date": "2026-12-09",
+    "time": "00:51:56"
+  },
+  {
+    "id": 3,
+    "description": "Taxi",
+    "amount": 80,
+    "date": "2026-12-09",
+    "time": "00:51:56"
+  },
+  {
+    "id": 4,
+    "description": "Groceries",
+    "amount": 650,
+    "date": "2026-12-09",
+    "time": "00:51:56"
+  },
+  {
+    "id": 5,
+    "description": "Internet",
+    "amount": 300,
+    "date": "2026-12-09",
+    "time": "00:51:56"
+  },
+  {
+    "id": 6,
+    "description": "Lunch",
+    "amount": 150,
+    "date": "2026-12-09",
+    "time": "00:51:57"
+  },
+  {
+    "id": 7,
+    "description": "Pharmacy",
+    "amount": 230,
+    "date": "2026-12-09",
+    "time": "00:51:57"
+  },
+  {
+    "id": 8,
+    "description": "Gym",
+    "amount": 400,
+    "date": "2026-12-09",
+    "time": "00:51:57"
+  },
+  {
+    "id": 9,
+    "description": "Book",
+    "amount": 180,
+    "date": "2026-12-09",
+    "time": "00:51:57"
+  },
+  {
+    "id": 10,
+    "description": "Metro",
+    "amount": 60,
+    "date": "2026-12-09",
+    "time": "00:51:58"
+  },
+  {
+    "id": 11,
+    "description": "Dinner",
+    "amount": 275,
+    "date": "2026-12-09",
+    "time": "00:51:58"
+  },
+  {
+    "id": 12,
+    "description": "Phone",
+    "amount": 200,
+    "date": "2026-12-09",
+    "time": "00:51:58"
+  },
+  {
+    "id": 13,
+    "description": "Movie",
+    "amount": 160,
+    "date": "2026-12-09",
+    "time": "00:51:58"
+  },
+  {
+    "id": 14,
+    "description": "Electricity",
+    "amount": 340,
+    "date": "2026-12-09",
+    "time": "00:51:59"
+  },
+  {
+    "id": 15,
+    "description": "Snacks",
+    "amount": 90,
+    "date": "2026-12-09",
+    "time": "00:51:59"
+  }
+]
